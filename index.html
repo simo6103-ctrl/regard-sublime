@@ -133,7 +133,7 @@ section { padding-block: clamp(72px, 10vw, 140px); }
 .hero .lead { margin-top: 28px; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .hero-media { position: relative; }
-.hero-media .main { aspect-ratio: 4/5; width: 100%; object-fit: cover; border-radius: 999px 999px var(--r) var(--r); }
+.hero-media .main { aspect-ratio: 4/5; width: 100%; object-fit: cover; object-position: 30% 40%; border-radius: 999px 999px var(--r) var(--r); }
 .hero-media .mini { position: absolute; left: -8%; bottom: 8%; width: 42%; aspect-ratio: 1/1; object-fit: cover; object-position: 50% 100%; border-radius: 24px; border: 6px solid var(--bg); box-shadow: 0 24px 50px rgba(27,18,21,.18); }
 .float { position: absolute; right: -4%; top: 12%; background: #fff; border-radius: 20px; padding: 14px 18px; box-shadow: 0 20px 44px rgba(27,18,21,.14); font-size: 13.5px; line-height: 1.35; display: grid; gap: 2px; max-width: 190px; }
 .float b { font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1; color: var(--rose); }
@@ -159,7 +159,7 @@ section { padding-block: clamp(72px, 10vw, 140px); }
 
 /* Trio */
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.trio article { background: var(--card); border-radius: var(--r); padding: clamp(24px, 3vw, 36px); display: grid; gap: 14px; align-content: start; min-height: 420px; transition: transform .3s, box-shadow .3s; }
+.trio article { background: var(--card); border-radius: var(--r); padding: clamp(24px, 3vw, 36px); display: grid; gap: 14px; align-content: start; min-height: 340px; transition: transform .3s, box-shadow .3s; }
 .trio article:hover { transform: translateY(-6px); box-shadow: 0 26px 60px rgba(27,18,21,.10); }
 .trio .n { font-family: var(--display); font-style: italic; font-size: 64px; line-height: 1; color: var(--rose); }
 .trio p { color: var(--muted); }
@@ -170,6 +170,9 @@ section { padding-block: clamp(72px, 10vw, 140px); }
 .trio article.pic p { color: #f1e3e6; }
 .trio article.pic .n { color: #fff; }
 .trio article.plain { background: var(--plum); color: #fff; align-content: end; }
+.trio article.soft { background: var(--blush); align-content: end; }
+.trio .more { justify-self: start; font-weight: 600; font-size: 15px; text-underline-offset: 4px; }
+.trio article.plain .more { color: #fff; }
 .trio article.plain p { color: #e3c9d2; }
 .trio article.plain .n { color: #e39ab7; }
 .band { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; background: var(--blush); border-radius: var(--r); padding: 26px clamp(24px, 3vw, 36px); }
@@ -187,6 +190,8 @@ section { padding-block: clamp(72px, 10vw, 140px); }
 .svc h3 { font-size: 26px; }
 .svc .price { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; align-self: center; }
 .svc p { grid-column: 1 / -1; color: var(--muted); font-size: 15.5px; }
+.svc-wa { grid-column: 1 / -1; justify-self: start; margin-top: 6px; font-size: 14px; font-weight: 600; color: #17703f; text-underline-offset: 4px; }
+.svc-wa:hover { color: var(--ink); }
 @media (max-width: 820px) { .panel { grid-template-columns: 1fr; } }
 
 /* Résultats : mosaïque */
@@ -299,6 +304,24 @@ section { padding-block: clamp(72px, 10vw, 140px); }
 footer { margin-top: clamp(56px, 8vw, 100px); border-top: 1px solid #3a2c30; padding-block: 28px 110px; font-size: 13.5px; color: #b9a6a6; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between; }
 footer img { height: 64px; width: auto; }
+footer a { color: inherit; text-underline-offset: 4px; }
+
+/* Fenêtre de demande de rendez-vous */
+.rdv { border: 0; padding: 0; border-radius: var(--r); background: var(--bg); color: var(--ink); width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; box-shadow: 0 40px 100px rgba(27,18,21,.35); }
+.rdv::backdrop { background: rgba(27,18,21,.6); }
+.rdv form { position: relative; display: grid; gap: 16px; padding: clamp(24px, 5vw, 40px); }
+.rdv h2 { font-size: clamp(34px, 6vw, 46px); }
+.rdv-lead { color: var(--muted); margin: -4px 0 4px; }
+.rdv label { display: grid; gap: 7px; font-size: 14px; font-weight: 600; min-width: 0; }
+.rdv input, .rdv select { font: 400 16px/1.2 var(--body); color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; width: 100%; min-width: 0; -webkit-appearance: none; appearance: none; }
+.rdv select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236c5b60' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 18px; padding-right: 42px; }
+.rdv input:focus-visible, .rdv select:focus-visible, .rdv button:focus-visible { outline: 2.5px solid var(--rose); outline-offset: 2px; }
+.rdv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 460px) { .rdv-row { grid-template-columns: 1fr; } }
+.rdv .btn { width: 100%; white-space: normal; text-align: center; line-height: 1.2; }
+.rdv-close { position: absolute; right: 14px; top: 14px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 24px; line-height: 1; cursor: pointer; color: var(--ink); }
+.rdv-error { margin: 0; color: #a32222; font-weight: 600; font-size: 14.5px; }
+.rdv-note { margin: 0; font-size: 13px; color: var(--muted); }
 
 /* Barre d'action sur téléphone */
 .dock { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 40; display: none; gap: 8px; background: rgba(255,255,255,.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 999px; padding: 6px; box-shadow: 0 16px 40px rgba(27,18,21,.18); }
@@ -335,7 +358,7 @@ footer img { height: 64px; width: auto; }
         <a href="#contact">Contact</a>
       </nav>
       <div style="display:flex; gap:8px; align-items:center">
-        <a class="btn btn-dark" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener" aria-label="Réserver sur WhatsApp"><svg><use href="#wa"/></svg><span>Réserver</span></a>
+        <a class="btn btn-dark" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20" target="_blank" rel="noopener" aria-label="Réserver sur WhatsApp"><svg><use href="#wa"/></svg><span>Réserver</span></a>
         <button class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
       </div>
     </div>
@@ -352,13 +375,13 @@ footer img { height: 64px; width: auto; }
         <h1 id="hero-title">Le regard, <em>sublimé.</em></h1>
         <p class="lead">Microblading, glaçage des lèvres, eye-liner permanent, maquillage de mariée, détatouage laser et soins de beauté, par Wafae El Idrissi, à Mers Sultan.</p>
         <div class="cta-row">
-          <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
-          <a class="btn btn-line" href="#prestations">Voir les prestations</a>
+          <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
+          <button type="button" class="btn btn-line" data-rdv>Demander un rendez-vous</button>
         </div>
       </div>
       <div class="hero-media">
-        <img class="main" src="images/hero-sourcils.jpg" alt="Sourcils dessinés poil à poil par Wafae El Idrissi" width="800" height="1000">
-        <img class="mini" src="images/levres-avant-apres-2.jpg" alt="Lèvres avant et après glaçage" width="800" height="800">
+        <!-- Plan large, sans avant/après ni gros plan : à remplacer par une photo de Wafae au travail ou du salon -->
+        <img class="main" src="images/portrait-wafae.jpg" alt="Wafae El Idrissi, fondatrice de Regard Sublime" width="880" height="1100">
         <div class="float"><b>100 %</b> de clientes qui recommandent l'institut sur Facebook (24 avis)</div>
       </div>
     </div>
@@ -390,18 +413,24 @@ footer img { height: 64px; width: auto; }
         <p class="lead">Sourcils, regard et lèvres : trois gestes qui vous font gagner du temps chaque matin, pour un visage naturellement parfait, jour après jour.</p>
       </div>
       <div class="trio reveal">
-        <article class="pic">
-          <img src="images/sourcils-detail.jpg" alt="" loading="lazy" width="800" height="1000">
-          <div><span class="n">01</span><h3>Des sourcils dessinés</h3><p>Microblading poil à poil ou microshading effet poudré, selon votre peau et la forme de votre visage.</p></div>
+        <!-- Pour ajouter une photo à une carte : class="pic" et <img src="images/..."> comme avant. Plans larges uniquement, sans avant/après. -->
+        <article class="soft">
+          <span class="n">01</span>
+          <h3>Des sourcils dessinés</h3>
+          <p>Microblading poil à poil ou microshading effet poudré, selon votre peau et la forme de votre visage.</p>
+          <a class="more" data-wa="Microblading ou microshading (sourcils)" href="#">Demander ce soin</a>
         </article>
         <article class="plain">
           <span class="n">02</span>
           <h3>Un regard intense</h3>
           <p>L'eye-liner permanent, fin ou plus marqué, pour un regard défini dès le réveil.</p>
+          <a class="more" data-wa="Eye-liner permanent" href="#">Demander ce soin</a>
         </article>
-        <article class="pic">
-          <img src="images/levres-avant-apres-1.jpg" alt="" loading="lazy" width="800" height="1000">
-          <div><span class="n">03</span><h3>Des lèvres éclatantes</h3><p>Le glaçage des lèvres redonne une couleur naturelle et rosée, qui tient jusqu'à 2 ans.</p></div>
+        <article class="soft">
+          <span class="n">03</span>
+          <h3>Des lèvres éclatantes</h3>
+          <p>Le glaçage des lèvres redonne une couleur naturelle et rosée, qui tient jusqu'à 2 ans.</p>
+          <a class="more" data-wa="Glaçage des lèvres" href="#">Demander ce soin</a>
         </article>
       </div>
       <div class="band reveal">
@@ -573,6 +602,23 @@ footer img { height: 64px; width: auto; }
     </div>
   </section>
 
+  <!-- LE SALON : à activer dès réception des photos ou de la vidéo de l'espace (accueil, cabine, hygiène).
+  <section id="salon" style="padding-top:0" aria-labelledby="salon-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="label">L'institut</span>
+        <h2 id="salon-title">Un espace pensé pour <em>votre confort</em></h2>
+        <p class="lead">Au 2e étage du 39 rue Omar Slaoui : un accueil chaleureux, une cabine dédiée et une hygiène stricte.</p>
+      </div>
+      <div class="mosaic reveal">
+        <div class="shot"><span class="tag">Accueil</span><img src="images/salon-accueil.jpg" alt="L'accueil de l'institut Regard Sublime" loading="lazy" width="800" height="1000"></div>
+        <div class="shot"><span class="tag">Cabine</span><img src="images/salon-cabine.jpg" alt="La cabine de soin" loading="lazy" width="800" height="1000"></div>
+        <div class="shot"><span class="tag">Matériel</span><img src="images/salon-materiel.jpg" alt="Le matériel stérile à usage unique" loading="lazy" width="800" height="1000"></div>
+      </div>
+    </div>
+  </section>
+  -->
+
   <!-- 05 ENGAGEMENTS -->
   <section aria-labelledby="promise-title">
     <div class="wrap">
@@ -690,7 +736,8 @@ footer img { height: 64px; width: auto; }
       <span class="label">Nous trouver</span>
       <h2 id="contact-title" style="margin-top:18px">Prête à <em>sublimer</em> votre regard ?</h2>
       <div class="cta-row">
-        <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
+        <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
+        <button type="button" class="btn btn-line" data-rdv>Demander un rendez-vous</button>
         <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=33.5875482%2C-7.6196189" target="_blank" rel="noopener">Itinéraire</a>
       </div>
       <div class="contact-grid">
@@ -721,17 +768,121 @@ footer img { height: 64px; width: auto; }
       <div class="wrap">
         <img src="images/logo-rs-blanc.png" alt="Logo Regard Sublime" width="360" height="310" loading="lazy">
         <span>© 2026 Regard Sublime · Centre de beauté et maquillage permanent à Casablanca</span>
+        <a href="mentions-legales.html">Mentions légales et confidentialité</a>
       </div>
     </footer>
   </section>
 </main>
 
 <div class="dock">
-  <a class="btn btn-line" href="tel:+212611563582">Appeler</a>
-  <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%2C%20je%20souhaite%20prendre%20rendez-vous." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver</a>
+  <button type="button" class="btn btn-line" data-rdv>Demander un RDV</button>
+  <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver</a>
 </div>
 
+<dialog class="rdv" id="rdv" aria-labelledby="rdv-title">
+  <form id="rdv-form" novalidate>
+    <button type="button" class="rdv-close" id="rdv-close" aria-label="Fermer">×</button>
+    <span class="label">Rendez-vous</span>
+    <h2 id="rdv-title">Demander un <em>rendez-vous</em></h2>
+    <p class="rdv-lead">30 secondes : Wafae vous répond sur WhatsApp avec ses disponibilités.</p>
+    <label for="rdv-nom">Nom et prénom
+      <input id="rdv-nom" name="nom" type="text" autocomplete="name" required maxlength="60">
+    </label>
+    <label for="rdv-tel">Téléphone
+      <input id="rdv-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="06 00 00 00 00">
+    </label>
+    <label for="rdv-presta">Prestation souhaitée
+      <select id="rdv-presta" name="prestation" required>
+        <option value="">Choisir une prestation</option>
+        <option>Microblading (sourcils)</option>
+        <option>Microshading (sourcils)</option>
+        <option>Eye-liner permanent</option>
+        <option>Glaçage des lèvres</option>
+        <option>Le Trio : sourcils, eye-liner et lèvres</option>
+        <option>Maquillage de mariée</option>
+        <option>Détatouage laser</option>
+        <option>Soin du visage</option>
+        <option>Formation</option>
+        <option>Autre prestation</option>
+      </select>
+    </label>
+    <div class="rdv-row">
+      <label for="rdv-jour">Jour souhaité
+        <input id="rdv-jour" name="jour" type="date">
+      </label>
+      <label for="rdv-moment">Créneau souhaité
+        <select id="rdv-moment" name="moment" required>
+          <option value="">Choisir</option>
+          <option>Matin (10 h – 13 h)</option>
+          <option>Après-midi (13 h – 17 h)</option>
+          <option>Fin de journée (17 h – 20 h)</option>
+          <option>Peu importe</option>
+        </select>
+      </label>
+    </div>
+    <p class="rdv-error" id="rdv-error" role="alert" hidden></p>
+    <button type="submit" class="btn btn-wa"><svg><use href="#wa"/></svg>Envoyer ma demande sur WhatsApp</button>
+    <p class="rdv-note">WhatsApp s'ouvre avec votre demande déjà écrite : il vous reste à appuyer sur Envoyer. Ce site n'enregistre pas vos informations. <a href="mentions-legales.html">Confidentialité</a></p>
+  </form>
+</dialog>
+
 <script>
+// Numéro WhatsApp de l'institut
+const WA = "https://wa.me/212611563582?text=";
+function waLink(text) { return WA + encodeURIComponent(text); }
+
+// Message WhatsApp pré-rempli pour chaque prestation
+(function () {
+  const msg = name => "Bonjour Regard Sublime 👋\nDemande de rendez-vous.\nPrestation souhaitée : " + name;
+  document.querySelectorAll(".svc").forEach(svc => {
+    const name = svc.querySelector("h3").textContent.trim();
+    const a = document.createElement("a");
+    a.className = "svc-wa"; a.target = "_blank"; a.rel = "noopener";
+    a.href = waLink(msg(name));
+    a.textContent = "Réserver sur WhatsApp";
+    a.setAttribute("aria-label", "Réserver sur WhatsApp : " + name);
+    svc.appendChild(a);
+  });
+  document.querySelectorAll("a[data-wa]").forEach(a => {
+    a.href = waLink(msg(a.dataset.wa)); a.target = "_blank"; a.rel = "noopener";
+  });
+})();
+
+// Formulaire de demande de rendez-vous : il compose le message WhatsApp, sans rien enregistrer
+(function () {
+  const dlg = document.getElementById("rdv"), form = document.getElementById("rdv-form"), err = document.getElementById("rdv-error");
+  const jour = document.getElementById("rdv-jour");
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  jour.min = today.toISOString().slice(0, 10);
+  function open() { err.hidden = true; if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+  function close() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
+  document.querySelectorAll("[data-rdv]").forEach(b => b.addEventListener("click", open));
+  document.getElementById("rdv-close").addEventListener("click", close);
+  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const f = form.elements, nom = f.nom.value.trim(), tel = f.tel.value.trim(), digits = tel.replace(/\D/g, "");
+    let m = "";
+    if (!nom) m = "Indiquez votre nom et votre prénom.";
+    else if (digits.length < 9) m = "Indiquez un numéro de téléphone complet.";
+    else if (!f.prestation.value) m = "Choisissez la prestation souhaitée.";
+    else if (!f.moment.value) m = "Choisissez un créneau.";
+    else if (f.jour.value && new Date(f.jour.value + "T12:00").getDay() === 0) m = "L'institut est fermé le dimanche : choisissez un autre jour.";
+    if (m) { err.textContent = m; err.hidden = false; return; }
+    let quand = f.moment.value;
+    if (f.jour.value) {
+      const d = new Date(f.jour.value + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+      quand = d + ", " + quand.charAt(0).toLowerCase() + quand.slice(1);
+    }
+    const text = "Bonjour Regard Sublime 👋\nDemande de rendez-vous\n• Nom : " + nom + "\n• Téléphone : " + tel +
+                 "\n• Prestation souhaitée : " + f.prestation.value + "\n• Créneau souhaité : " + quand;
+    const url = waLink(text);
+    const w = window.open(url, "_blank", "noopener");
+    if (!w) location.href = url;
+    close();
+  });
+})();
+
 // Onglets des prestations (clic et flèches du clavier)
 (function () {
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
