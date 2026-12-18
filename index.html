@@ -468,6 +468,7 @@ footer a { color: inherit; text-underline-offset: 4px; }
 
       <div class="tabs" role="tablist" aria-label="Familles de prestations">
         <button class="tab" role="tab" id="tab-regard" aria-controls="p-regard" aria-selected="true">Regard et lèvres</button>
+        <button class="tab" role="tab" id="tab-dermo" aria-controls="p-dermo" aria-selected="false" tabindex="-1">Cuir chevelu, barbe et peau</button>
         <button class="tab" role="tab" id="tab-mariee" aria-controls="p-mariee" aria-selected="false" tabindex="-1">Maquillage</button>
         <button class="tab" role="tab" id="tab-visage" aria-controls="p-visage" aria-selected="false" tabindex="-1">Soins du visage</button>
         <button class="tab" role="tab" id="tab-laser" aria-controls="p-laser" aria-selected="false" tabindex="-1">Détatouage et laser</button>
@@ -479,10 +480,20 @@ footer a { color: inherit; text-underline-offset: 4px; }
         <div class="svc"><h3>Microblading</h3><span class="price">dès 1 000 DH</span><p>Pigmentation poil à poil, dessinée à la main, pour un effet naturel.</p></div>
         <div class="svc"><h3>Microshading</h3><span class="price">dès 1 000 DH</span><p>Effet poudré, idéal pour les peaux grasses ou un rendu plus maquillé.</p></div>
         <div class="svc"><h3>Combo sourcils</h3><span class="price">dès 2 000 DH</span><p>Microblading et microshading combinés, pour plus de densité.</p></div>
+        <div class="svc"><h3>Nanoblading et micro-powder</h3><span class="price"><span class="todo">sur devis</span></span><p>Deux autres techniques pour les sourcils : des poils encore plus fins, ou un effet poudré très léger.</p></div>
         <div class="svc"><h3>Eye-liner permanent</h3><span class="price">dès 1 900 DH</span><p>Un trait précis qui intensifie le regard sans maquillage.</p></div>
         <div class="svc"><h3>Glaçage des lèvres, effet naturel</h3><span class="price">dès 1 000 DH</span><p>Une couleur douce qui s'estompe d'environ 40 % à la cicatrisation, pour un rendu naturel.</p></div>
+        <div class="svc"><h3>Lèvres effet rouge à lèvres</h3><span class="price"><span class="todo">sur devis</span></span><p>Une couleur franche, comme un rouge à lèvres qui tient, sans retouche dans la journée.</p></div>
         <div class="svc"><h3>Soft Shading Lips</h3><span class="price">dès 1 000 DH</span><p>Une couleur subtile, posée tout en douceur.</p></div>
         <div class="svc"><h3>Full Candy Lips</h3><span class="price">dès 1 200 DH</span><p>Pigment sur toute la lèvre, en nude, bois de rose, beige, rouge ou rosé.</p></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-dermo" aria-labelledby="tab-dermo" hidden>
+        <div class="svc"><h3>Dermopigmentation du cuir chevelu</h3><span class="price"><span class="todo">sur devis</span></span><p>Pour les hommes et les femmes : densifier une zone clairsemée ou masquer une cicatrice. Deux techniques, le poil à poil ou l'effet points (nano).</p></div>
+        <div class="svc"><h3>Barbe</h3><span class="price"><span class="todo">sur devis</span></span><p>Des poils dessinés pour combler les trous d'une barbe ou cacher une petite cicatrice.</p></div>
+        <div class="svc"><h3>Camouflage de cicatrices</h3><span class="price"><span class="todo">sur devis</span></span><p>La pigmentation rapproche la cicatrice de la couleur de la peau pour la rendre discrète.</p></div>
+        <div class="svc"><h3>Taches de rousseur</h3><span class="price"><span class="todo">sur devis</span></span><p>Des taches de rousseur naturelles, posées une à une.</p></div>
+        <div class="svc"><h3>Grain de beauté</h3><span class="price"><span class="todo">sur devis</span></span><p>Un grain de beauté dessiné, à l'endroit de votre choix.</p></div>
       </div>
 
       <div class="panel" role="tabpanel" id="p-mariee" aria-labelledby="tab-mariee" hidden>
@@ -539,10 +550,12 @@ footer a { color: inherit; text-underline-offset: 4px; }
         <span class="num" aria-hidden="true">03</span>
         <span class="label">Résultats</span>
         <h2 id="gal-title">Avant, <em>après</em></h2>
-        <p class="lead">De vraies clientes de l'institut, photographiées avant et après leur séance.</p>
+        <p class="lead">De vraies clientes et de vrais clients de l'institut, photographiés avant et après leur séance.</p>
       </div>
       <div class="pairs reveal">
         <div class="ba"><span class="tag">Sourcils</span><figure><img src="images/wafae/sourcils-1-avant.jpg" alt="Sourcils avant la séance" loading="lazy" width="768" height="1024"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/sourcils-1-apres.jpg" alt="Sourcils après la séance" loading="lazy" width="768" height="1024"><figcaption>Après</figcaption></figure></div>
+        <div class="ba"><span class="tag">Cuir chevelu</span><figure><img src="images/wafae/cuir-chevelu-1-avant.jpg" alt="Cuir chevelu clairsemé avant la dermopigmentation" loading="lazy" width="630" height="954"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/cuir-chevelu-1-apres.jpg" alt="Cuir chevelu après la dermopigmentation, effet de densité" loading="lazy" width="618" height="954"><figcaption>Après</figcaption></figure></div>
+        <div class="ba"><span class="tag">Cuir chevelu</span><figure><img src="images/wafae/cuir-chevelu-2-avant.jpg" alt="Cuir chevelu clairsemé avant la dermopigmentation" loading="lazy" width="612" height="942"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/cuir-chevelu-2-apres.jpg" alt="Cuir chevelu après la dermopigmentation, effet de densité" loading="lazy" width="627" height="942"><figcaption>Après</figcaption></figure></div>
         <div class="ba"><span class="tag">Sourcils</span><figure><img src="images/wafae/sourcils-2-avant.jpg" alt="Sourcils avant la séance" loading="lazy" width="768" height="1024"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/sourcils-2-apres.jpg" alt="Sourcils après la séance" loading="lazy" width="768" height="1024"><figcaption>Après</figcaption></figure></div>
         <div class="ba"><span class="tag">Lèvres</span><figure><img src="images/wafae/levres-1-avant.jpg" alt="Lèvres avant la séance" loading="lazy" width="768" height="1024"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/levres-1-apres.jpg" alt="Lèvres après la séance" loading="lazy" width="768" height="1024"><figcaption>Après</figcaption></figure></div>
         <div class="ba"><span class="tag">Sourcils</span><figure><img src="images/wafae/sourcils-3-avant.jpg" alt="Sourcils avant la séance" loading="lazy" width="768" height="1024"><figcaption>Avant</figcaption></figure><figure><img src="images/wafae/sourcils-3-apres.jpg" alt="Sourcils après la séance" loading="lazy" width="768" height="1024"><figcaption>Après</figcaption></figure></div>
