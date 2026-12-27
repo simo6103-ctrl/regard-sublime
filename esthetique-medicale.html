@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esthétique médicale à Casablanca · Regard Sublime</title>
+<meta name="description" content="Esthétique médicale à Casablanca (Mers Sultan) : micropigmentation capillaire, détatouage laser, camouflage des cicatrices, des vergetures et du vitiligo, et soins de la peau. Sans injection, par Wafae El Idrissi, institut Regard Sublime.">
+<meta property="og:title" content="Esthétique médicale à Casablanca · Regard Sublime">
+<meta property="og:description" content="Micropigmentation capillaire, détatouage laser, camouflage et soins de la peau, par Wafae El Idrissi, à Casablanca.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<!-- Aperçu : masqué des moteurs de recherche. Supprimer la ligne suivante le jour du lancement public. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1ec">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Regard Sublime",
+  "description": "Centre de beauté et maquillage permanent à Casablanca : microblading, glaçage des lèvres, eye-liner permanent, maquillage de mariée, soins du visage, détatouage laser, épilation laser, micropigmentation capillaire, formations.",
+  "founder": {"@type": "Person", "name": "Wafae El Idrissi"},
+  "telephone": "+212611563582",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "39 rue Omar Slaoui, Plateaux Taoufiq, 2e étage",
+    "postalCode": "20140",
+    "addressLocality": "Casablanca",
+    "addressRegion": "Mers Sultan",
+    "addressCountry": "MA"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 33.5875482, "longitude": -7.6196189},
+  "hasMap": "https://www.google.com/maps?cid=7096666060193392650",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00", "closes": "20:00"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/regard.sublime/",
+    "https://www.facebook.com/regardsublime.ma"
+  ]
+}
+</script>
+<style>
+/* Version 2 : mise en page éditoriale. Fond ivoire, grands titres en serif, sections numérotées, photos en mosaïque. */
+:root {
+  --bg: #f6f1ec;
+  --card: #ffffff;
+  --ink: #1b1215;
+  --muted: #6c5b60;
+  --plum: #3d1428;
+  --rose: #a8456b;
+  --blush: #eedbd7;
+  --sand: #e9dfd6;
+  --line: #e1d5cf;
+  --gold: #b0844a;
+  --todo: #ffe98a;
+  --wa: #1f9d55;
+  --display: "Instrument Serif", "Didot", Georgia, serif;
+  --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --r: 28px;
+  --wrap: 1240px;
+  --pad: clamp(20px, 4vw, 48px);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+p { margin: 0; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 400; line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+h1 em, h2 em { font-style: italic; color: var(--rose); }
+h2 { font-size: clamp(40px, 6.2vw, 84px); }
+h3 { font-size: 30px; line-height: 1.1; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-inline: max(var(--pad), env(safe-area-inset-left)) max(var(--pad), env(safe-area-inset-right)); }
+section { padding-block: clamp(72px, 10vw, 140px); }
+.label { font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: clamp(17px, 1.5vw, 20px); color: var(--muted); max-width: 56ch; }
+.todo { background: var(--todo); color: #3d3200; border-radius: 4px; padding: 0 5px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.draft { background: var(--todo); color: #3d3200; font-size: 13.5px; text-align: center; padding: 8px 16px; }
+
+/* En-tête de section : numéro + titre + texte */
+.head { display: grid; grid-template-columns: auto 1fr; gap: 8px clamp(20px, 4vw, 64px); align-items: start; margin-bottom: clamp(36px, 5vw, 72px); }
+.head .num { font-family: var(--display); font-size: clamp(64px, 11vw, 168px); line-height: .8; color: var(--blush); grid-row: span 3; }
+.head .label { align-self: end; }
+.head .lead { margin-top: 10px; }
+@media (max-width: 700px) { .head { grid-template-columns: 1fr; } .head .num { grid-row: auto; } }
+
+/* Boutons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 600 15.5px/1 var(--body); text-decoration: none; padding: 17px 26px; border-radius: 999px; border: 1.5px solid transparent; cursor: pointer; transition: transform .2s, background .2s, color .2s; white-space: nowrap; }
+.btn:hover { transform: translateY(-2px); }
+.btn svg { width: 19px; height: 19px; flex: none; }
+.btn-dark { background: var(--ink); color: #fff; }
+.btn-dark:hover { background: var(--plum); }
+.btn-wa { background: var(--wa); color: #fff; }
+.btn-wa:hover { background: #178046; }
+.btn-line { border-color: currentColor; background: transparent; }
+.btn-line:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.on-dark .btn-line:hover { background: #fff; color: var(--plum); border-color: #fff; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* En-tête du site */
+.site-header { position: sticky; top: 0; z-index: 30; padding-block: 12px; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: rgba(255,255,255,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 999px; padding: 8px 8px 8px 20px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 25px; text-decoration: none; white-space: nowrap; }
+.logo img { height: 34px; width: auto; }
+.logo i { color: var(--rose); }
+.nav { display: flex; gap: 4px; font-size: 14.5px; font-weight: 500; }
+.nav a { text-decoration: none; padding: 9px 14px; border-radius: 999px; color: var(--muted); }
+.nav a:hover { background: var(--sand); color: var(--ink); }
+.bar .btn { padding: 13px 20px; font-size: 14.5px; }
+.menu-btn { display: none; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line); background: #fff; cursor: pointer; align-items: center; justify-content: center; }
+.menu-btn svg { width: 20px; height: 20px; }
+@media (max-width: 980px) {
+  .nav { display: none; position: absolute; left: var(--pad); right: var(--pad); top: calc(100% - 2px); flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 10px; box-shadow: 0 20px 50px rgba(27,18,21,.14); font-size: 17px; }
+  .nav.open { display: flex; }
+  .nav a { padding: 13px 16px; }
+  .menu-btn { display: inline-flex; }
+  .bar .btn span { display: none; }
+  .bar .btn { padding: 13px; }
+}
+
+/* Hero */
+.hero { padding-block: clamp(28px, 4vw, 56px) clamp(56px, 8vw, 110px); }
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.hero h1 { font-size: clamp(60px, 10.5vw, 156px); line-height: .88; margin-top: 22px; letter-spacing: -.025em; }
+.hero .lead { margin-top: 28px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.hero-media { position: relative; }
+.hero-media .main { aspect-ratio: 4/5; width: 100%; object-fit: cover; object-position: 30% 40%; border-radius: 999px 999px var(--r) var(--r); }
+.hero-media .mini { position: absolute; left: -8%; bottom: 8%; width: 42%; aspect-ratio: 1/1; object-fit: cover; object-position: 50% 100%; border-radius: 24px; border: 6px solid var(--bg); box-shadow: 0 24px 50px rgba(27,18,21,.18); }
+.float { position: absolute; right: -4%; top: 12%; background: #fff; border-radius: 20px; padding: 14px 18px; box-shadow: 0 20px 44px rgba(27,18,21,.14); font-size: 13.5px; line-height: 1.35; display: grid; gap: 2px; max-width: 190px; }
+.float b { font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1; color: var(--rose); }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-media { max-width: 460px; margin-inline: auto; width: 86%; }
+  .float { right: -6%; }
+}
+
+/* Chiffres de preuve */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin-top: clamp(44px, 6vw, 80px); }
+.stats div { padding: 22px 20px 0 0; display: grid; gap: 4px; align-content: start; justify-items: start; }
+.stats div + div { border-left: 1px solid var(--line); padding-left: 20px; }
+.stats b { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 3.6vw, 48px); line-height: 1; }
+.stats span { font-size: 14px; color: var(--muted); }
+@media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 22px; } .stats div:nth-child(3) { border-left: 0; padding-left: 0; } }
+
+/* Bandeau défilant */
+.marquee { background: var(--plum); color: #f6e7ea; overflow: hidden; padding-block: 18px; }
+.marquee-track { display: flex; gap: 44px; width: max-content; animation: slide 38s linear infinite; font-family: var(--display); font-size: clamp(24px, 3vw, 38px); white-space: nowrap; }
+.marquee-track span::after { content: "✦"; margin-left: 44px; color: #d08aa5; font-size: .6em; vertical-align: middle; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+/* Trio */
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.trio article { background: var(--card); border-radius: var(--r); padding: clamp(24px, 3vw, 36px); display: grid; gap: 14px; align-content: start; min-height: 340px; transition: transform .3s, box-shadow .3s; }
+.trio article:hover { transform: translateY(-6px); box-shadow: 0 26px 60px rgba(27,18,21,.10); }
+.trio .n { font-family: var(--display); font-style: italic; font-size: 64px; line-height: 1; color: var(--rose); }
+.trio p { color: var(--muted); }
+.trio article.pic { padding: 0; overflow: hidden; position: relative; color: #fff; align-content: end; }
+.trio article.pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.trio article.pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,18,21,0) 30%, rgba(27,18,21,.82)); }
+.trio article.pic > div { position: relative; z-index: 1; padding: clamp(24px, 3vw, 36px); display: grid; gap: 10px; }
+.trio article.pic p { color: #f1e3e6; }
+.trio article.pic .n { color: #fff; }
+.trio article.plain { background: var(--plum); color: #fff; align-content: end; }
+.trio article.soft { background: var(--blush); align-content: end; }
+.trio .more { justify-self: start; font-weight: 600; font-size: 15px; text-underline-offset: 4px; }
+.trio article.plain .more { color: #fff; }
+.trio article.plain p { color: #e3c9d2; }
+.trio article.plain .n { color: #e39ab7; }
+.band { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; background: var(--blush); border-radius: var(--r); padding: 26px clamp(24px, 3vw, 36px); }
+.band strong { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; }
+@media (max-width: 900px) { .trio { grid-template-columns: 1fr; } .trio article { min-height: 0; } .trio article.pic { min-height: 380px; } }
+
+/* Prestations */
+.services { background: var(--card); border-radius: clamp(28px, 4vw, 56px); margin-inline: clamp(8px, 1.5vw, 20px); }
+.tabs { display: flex; gap: 8px; margin-bottom: 30px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { font: 600 15px/1 var(--body); padding: 14px 20px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; white-space: nowrap; flex: none; }
+.tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 5vw, 72px); }
+.svc { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; padding: 22px 0; border-top: 1px solid var(--line); }
+.svc h3 { font-size: 26px; }
+.svc .price { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; align-self: center; }
+.svc p { grid-column: 1 / -1; color: var(--muted); font-size: 15.5px; }
+.svc-wa { grid-column: 1 / -1; justify-self: start; margin-top: 6px; font-size: 14px; font-weight: 600; color: #17703f; text-underline-offset: 4px; }
+.svc-wa:hover { color: var(--ink); }
+@media (max-width: 820px) { .panel { grid-template-columns: 1fr; } }
+
+/* Résultats : mosaïque */
+.mosaic { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.shot { position: relative; border-radius: var(--r); overflow: hidden; background: var(--blush); aspect-ratio: 4/5; }
+.shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.shot:hover img { transform: scale(1.04); }
+.shot .tag { position: absolute; left: 14px; top: 14px; z-index: 1; background: rgba(255,255,255,.92); font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px; }
+.shot:nth-child(3n+2) { margin-top: clamp(0px, 4vw, 56px); }
+@media (max-width: 820px) { .mosaic { grid-template-columns: 1fr 1fr; gap: 10px; } .shot:nth-child(3n+2) { margin-top: 0; } .shot:nth-child(even) { margin-top: 28px; } }
+
+/* Détatouage : vidéo + texte */
+.feature .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 6vw, 96px); align-items: center; }
+.feature video { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; border-radius: var(--r); background: var(--blush); display: block; }
+.feature-text { display: grid; gap: 22px; justify-items: start; }
+.ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.ticks li { padding-left: 28px; position: relative; }
+.ticks li::before { content: "✦"; position: absolute; left: 0; top: 3px; color: var(--rose); font-size: 13px; }
+@media (max-width: 900px) { .feature .wrap { grid-template-columns: 1fr; } .feature video { max-width: 460px; } }
+
+/* Résultats : paires avant / après, photos seules, vidéos */
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+.posts figure { margin: 0; position: relative; border-radius: var(--r); overflow: hidden; background: var(--blush); aspect-ratio: 4/5; }
+.posts img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.posts .tag { position: absolute; left: 14px; bottom: 14px; z-index: 1; background: rgba(255,255,255,.92); font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px; }
+@media (max-width: 820px) { .posts { grid-template-columns: 1fr 1fr; gap: 10px; } }
+.feature video.tall { aspect-ratio: 9/16; max-width: 360px; justify-self: center; }
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ba { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; border-radius: var(--r); overflow: hidden; background: var(--bg); aspect-ratio: 3/2; }
+.ba figure { margin: 0; position: relative; overflow: hidden; background: var(--blush); }
+.ba img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.ba:hover img { transform: scale(1.03); }
+.ba figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(27,18,21,.72); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+.ba figure + figure figcaption { background: var(--rose); }
+.ba > .tag { position: absolute; left: 14px; top: 14px; z-index: 1; background: rgba(255,255,255,.92); font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px; }
+.sub { font-family: var(--display); font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; margin: clamp(40px, 6vw, 72px) 0 18px; }
+.singles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.singles .shot { margin-top: 0 !important; aspect-ratio: 4/5; }
+.clips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.clips video { width: 100%; height: auto; aspect-ratio: 9/16; object-fit: cover; border-radius: var(--r); background: var(--blush); display: block; }
+@media (max-width: 820px) { .pairs { grid-template-columns: 1fr; } .singles, .clips { grid-template-columns: 1fr 1fr; gap: 10px; } }
+
+/* Mariée */
+.bride { background: var(--plum); color: #f6e7ea; border-radius: clamp(28px, 4vw, 56px); margin-inline: clamp(8px, 1.5vw, 20px); }
+.bride .label, .bride .lead { color: #d9b9c4; }
+.bride .head .num { color: #5a2540; }
+.bride h2 em { color: #e39ab7; }
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; }
+.timeline li { position: relative; padding: 34px 20px 0 0; display: grid; gap: 8px; align-content: start; border-top: 1px solid #6a3250; }
+.timeline li::before { content: ""; position: absolute; left: 0; top: -7px; width: 13px; height: 13px; border-radius: 50%; background: #e39ab7; }
+.timeline .when { font-family: var(--display); font-size: 40px; line-height: 1; color: #fff; }
+.timeline p { color: #d9b9c4; font-size: 15.5px; }
+.packs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: clamp(44px, 6vw, 80px); }
+.pack { border: 1px solid #6a3250; border-radius: var(--r); padding: clamp(26px, 3vw, 40px); display: grid; gap: 18px; align-content: start; }
+.pack.featured { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+.pack .label { color: inherit; opacity: .75; }
+.pack .amount { font-family: var(--display); font-size: clamp(52px, 6vw, 76px); line-height: 1; }
+.pack ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15.5px; }
+.pack li { padding-left: 26px; position: relative; }
+.pack li::before { content: "✦"; position: absolute; left: 0; color: #e39ab7; font-size: 12px; top: 4px; }
+.pack.featured li::before { color: var(--rose); }
+@media (max-width: 900px) {
+  .timeline { grid-template-columns: 1fr; }
+  .timeline li { border-top: 0; border-left: 1px solid #6a3250; padding: 0 0 28px 26px; }
+  .timeline li::before { left: -7px; top: 8px; }
+  .packs { grid-template-columns: 1fr; }
+}
+
+/* Engagements */
+.promises { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.promises div { background: var(--card); border-radius: var(--r); padding: 28px; display: grid; gap: 12px; align-content: start; }
+.promises .ico { width: 52px; height: 52px; border-radius: 50%; background: var(--blush); color: var(--plum); display: grid; place-items: center; }
+.promises .ico svg { width: 24px; height: 24px; }
+.promises h3 { font-size: 26px; }
+.promises p { color: var(--muted); font-size: 15.5px; }
+@media (max-width: 980px) { .promises { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .promises { grid-template-columns: 1fr; } }
+
+/* Wafae */
+.about .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(28px, 6vw, 96px); align-items: center; }
+.portrait { width: 100%; object-fit: cover; aspect-ratio: 4/5; border-radius: 999px 999px var(--r) var(--r); background: linear-gradient(160deg, #ead0cf, #cf98ab); display: grid; place-items: center; text-align: center; padding: 24px; color: var(--plum); font-size: 14px; }
+.about-text { display: grid; gap: 22px; justify-items: start; }
+.about-text h2 { font-size: clamp(48px, 7vw, 104px); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips span { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 500; }
+@media (max-width: 900px) { .about .wrap { grid-template-columns: 1fr; } .portrait { max-width: 340px; } }
+
+/* Académie + solidaire */
+.duo { display: grid; grid-template-columns: 1.2fr .8fr; gap: 16px; }
+.duo article { border-radius: var(--r); padding: clamp(28px, 4vw, 52px); display: grid; gap: 18px; align-content: start; justify-items: start; background: var(--card); }
+.duo article.warm { background: var(--blush); }
+.duo h2 { font-size: clamp(36px, 4.4vw, 60px); }
+.duo p { color: var(--muted); }
+@media (max-width: 900px) { .duo { grid-template-columns: 1fr; } }
+
+/* Avis */
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.review { background: var(--card); border-radius: var(--r); padding: 30px; display: grid; gap: 14px; align-content: start; justify-items: start; }
+.stars { color: var(--gold); letter-spacing: 3px; }
+.review { margin: 0; }
+.review blockquote { margin: 0; font-family: var(--display); font-size: 23px; line-height: 1.28; }
+.review figcaption { display: grid; gap: 2px; margin-top: auto; }
+.review figcaption span { font-size: 13.5px; color: var(--muted); }
+@media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+
+/* FAQ */
+.faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 6vw, 96px); align-items: start; }
+.faq { display: grid; }
+.faq details { border-top: 1px solid var(--line); padding: 22px 0; }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { font-family: var(--display); font-size: clamp(22px, 2.4vw, 30px); line-height: 1.15; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; font-family: var(--body); font-size: 20px; transition: transform .25s, background .25s; }
+.faq details[open] summary::after { transform: rotate(45deg); background: var(--ink); color: #fff; border-color: var(--ink); }
+.faq details p { color: var(--muted); margin-top: 12px; max-width: 62ch; }
+@media (max-width: 900px) { .faq-grid { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact { background: var(--ink); color: #f3ebe6; border-radius: clamp(28px, 4vw, 56px) clamp(28px, 4vw, 56px) 0 0; padding-bottom: 0; }
+.contact .label { color: #b9a6a6; }
+.contact h2 { font-size: clamp(52px, 9.5vw, 148px); line-height: .9; }
+.contact h2 em { color: #e39ab7; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: clamp(24px, 4vw, 56px); margin-top: clamp(44px, 6vw, 80px); padding-top: 36px; border-top: 1px solid #3a2c30; }
+.contact-grid h3 { font-family: var(--body); font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #b9a6a6; margin-bottom: 14px; }
+.hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hours td { padding: 7px 0; border-bottom: 1px solid #3a2c30; }
+.hours td:last-child { text-align: right; }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+.map { margin-top: clamp(32px, 5vw, 56px); border-radius: var(--r); overflow: hidden; height: clamp(300px, 38vw, 440px); background: #2a2023; }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; }
+.map-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; font-size: 15px; }
+footer { margin-top: clamp(56px, 8vw, 100px); border-top: 1px solid #3a2c30; padding-block: 28px 110px; font-size: 13.5px; color: #b9a6a6; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between; }
+footer img { height: 64px; width: auto; }
+footer a { color: inherit; text-underline-offset: 4px; }
+
+/* Fenêtre de demande de rendez-vous */
+.rdv { border: 0; padding: 0; border-radius: var(--r); background: var(--bg); color: var(--ink); width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; box-shadow: 0 40px 100px rgba(27,18,21,.35); }
+.rdv::backdrop { background: rgba(27,18,21,.6); }
+.rdv form { position: relative; display: grid; gap: 16px; padding: clamp(24px, 5vw, 40px); }
+.rdv h2 { font-size: clamp(34px, 6vw, 46px); }
+.rdv-lead { color: var(--muted); margin: -4px 0 4px; }
+.rdv label { display: grid; gap: 7px; font-size: 14px; font-weight: 600; min-width: 0; }
+.rdv input, .rdv select { font: 400 16px/1.2 var(--body); color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; width: 100%; min-width: 0; -webkit-appearance: none; appearance: none; }
+.rdv select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236c5b60' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 18px; padding-right: 42px; }
+.rdv input:focus-visible, .rdv select:focus-visible, .rdv button:focus-visible { outline: 2.5px solid var(--rose); outline-offset: 2px; }
+.rdv-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 460px) { .rdv-row { grid-template-columns: 1fr; } }
+.rdv .btn { width: 100%; white-space: normal; text-align: center; line-height: 1.2; }
+.rdv-close { position: absolute; right: 14px; top: 14px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 24px; line-height: 1; cursor: pointer; color: var(--ink); }
+.rdv-error { margin: 0; color: #a32222; font-weight: 600; font-size: 14.5px; }
+.rdv-note { margin: 0; font-size: 13px; color: var(--muted); }
+
+/* Barre d'action sur téléphone */
+.dock { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 40; display: none; gap: 8px; background: rgba(255,255,255,.9); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 999px; padding: 6px; box-shadow: 0 16px 40px rgba(27,18,21,.18); }
+.dock .btn { flex: 1; padding: 15px 12px; }
+@media (max-width: 760px) { .dock { display: flex; } }
+
+/* Apparition au défilement (seulement si JavaScript est actif) */
+.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+/* Page dédiée */
+.hero h1 { font-size: clamp(38px, 10.4vw, 96px); overflow-wrap: break-word; }
+.am { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: clamp(18px, 3vw, 40px); align-items: start; }
+.am-vid { grid-template-columns: 1fr; gap: 14px; }
+.am-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.am-pics figure { margin: 0; position: relative; border-radius: var(--r); overflow: hidden; background: var(--blush); }
+.am-pics img { width: 100%; height: auto; display: block; }
+.am-pics .tag { position: absolute; left: 12px; bottom: 12px; z-index: 1; background: rgba(255,255,255,.92); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; }
+@media (max-width: 820px) { .am { grid-template-columns: 1fr; } .am-vid { grid-template-columns: 1fr 1fr; } .am-vid video:only-child { grid-column: 1 / -1; max-width: 300px; justify-self: center; } .am-pics { grid-template-columns: 1fr; } }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></symbol></svg>
+
+
+<header class="site-header">
+  <div class="wrap" style="position:relative">
+    <div class="bar">
+      <a class="logo" href="index.html"><img src="images/logo-rs-prune.png" alt="" width="360" height="310"><span>Regard <i>Sublime</i></span></a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="index.html#prestations">Prestations</a>
+        <a href="index.html#resultats">Résultats</a>
+        <a href="index.html#detatouage">Détatouage</a>
+        <a href="index.html#mariee">Mariée</a>
+        <a href="index.html#wafae">Wafae</a>
+        <a href="index.html#academie">Académie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex; gap:8px; align-items:center">
+        <a class="btn btn-dark" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20Esth%C3%A9tique%20m%C3%A9dicale" target="_blank" rel="noopener" aria-label="Réserver sur WhatsApp"><svg><use href="#wa"/></svg><span>Réserver</span></a>
+        <button class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="label">Regard Sublime · Casablanca</span>
+        <h1 id="hero-title">Esthétique médicale <em>à Casablanca</em></h1>
+        <p class="lead">Micropigmentation capillaire, détatouage laser, camouflage des cicatrices, des vergetures et du vitiligo, et soins de la peau. Des soins réalisés par Wafae El Idrissi, sans injection, à Mers Sultan.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20Esth%C3%A9tique%20m%C3%A9dicale" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
+          <button type="button" class="btn btn-line" data-rdv>Demander un rendez-vous</button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img class="main" src="images/ambiance-salle-de-soin.jpg" alt="Une salle de soin" width="720" height="900">
+        <div class="float"><b>+ de 15 ans</b> d'expérience en pigmentation</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capillaire" class="services" style="padding-top:0" aria-labelledby="capillaire-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="num" aria-hidden="true">01</span>
+        <span class="label">Cuir chevelu</span>
+        <h2 id="capillaire-title">Micropigmentation <em>capillaire</em></h2>
+        <p class="lead">De très petits points de pigment sur le cuir chevelu, pour un effet de densité. Le résultat varie d'une personne à l'autre.</p>
+      </div>
+      <div class="am reveal">
+        <div class="clips am-vid">
+          <video src="videos/post-micropigmentation-capillaire.mp4" poster="images/posts/video-micropigmentation-capillaire.jpg" muted loop playsinline preload="none" aria-label="La micropigmentation capillaire expliquée en vidéo"></video>
+        </div>
+        <div class="am-pics">
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-1-ligne-frontale.jpg" alt="Ligne frontale avant et après la micropigmentation capillaire" loading="lazy" width="1264" height="954"></figure>
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-2-densite.jpg" alt="Densité du cuir chevelu avant et après la micropigmentation capillaire" loading="lazy" width="1257" height="942"></figure>
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-3-sommet.jpg" alt="Sommet du crâne avant et après la micropigmentation capillaire" loading="lazy" width="848" height="1280"></figure>
+        </div>
+      </div>
+      <div class="panel reveal" style="margin-top:clamp(28px,4vw,48px)">
+        <div class="svc"><h3>Micropigmentation capillaire</h3><span class="price">sur devis</span><p>Pour les hommes et les femmes : densifier une zone clairsemée du cuir chevelu ou masquer une cicatrice. <a href="micropigmentation-capillaire.html">En savoir plus</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="laser" class="services" style="padding-top:0" aria-labelledby="laser-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="num" aria-hidden="true">02</span>
+        <span class="label">Laser</span>
+        <h2 id="laser-title">Détatouage et <em>soins au laser</em></h2>
+        <p class="lead">Le laser fragmente l'encre du tatouage en fines particules, que le corps élimine peu à peu, en plusieurs séances espacées.</p>
+      </div>
+      <div class="am reveal">
+        <div class="clips am-vid">
+          <video src="videos/detatouage-laser-explication.mp4" poster="images/detatouage-laser-explication-poster.jpg" muted loop playsinline preload="none" aria-label="Le détatouage laser expliqué en vidéo"></video>
+        </div>
+        <div class="am-pics">
+          <figure><span class="tag">Avant / après</span><img src="images/detatouage-sourcils.jpg" alt="Sourcils avant et après détatouage d'un ancien pigment" loading="lazy" width="1100" height="1100"></figure>
+        </div>
+      </div>
+      <div class="panel reveal" style="margin-top:clamp(28px,4vw,48px)">
+        <div class="svc"><h3>Détatouage laser</h3><span class="price">dès 300 DH</span><p>Laser à technologie picoseconde, sur les tatouages noirs ou en couleur : sourcils, lèvres, bras, jambes, wcham. Diagnostic offert ; le nombre de séances dépend de l'encre et de la taille.</p></div>
+        <div class="svc"><h3>Détatouage des sourcils</h3><span class="price">sur devis</span><p>Pour effacer ou éclaircir un ancien tatouage des sourcils avant de les redessiner.</p></div>
+        <div class="svc"><h3>Dépigmentation</h3><span class="price">sur devis</span><p>Correction d'un ancien maquillage permanent : couleur virée, forme à reprendre. Quand la correction n'est pas possible, on repart de zéro.</p></div>
+        <div class="svc"><h3>Photo-rajeunissement</h3><span class="price">sur demande</span><p>Taches, pores dilatés, cicatrices : sur le visage, les mains et le décolleté.</p></div>
+        <div class="svc"><h3>Carbon laser peel</h3><span class="price">sur demande</span><p>Un peeling au laser pour resserrer les pores et raviver l'éclat du teint.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="camouflage" class="services" style="padding-top:0" aria-labelledby="camouflage-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="num" aria-hidden="true">03</span>
+        <span class="label">Dermopigmentation</span>
+        <h2 id="camouflage-title">Camoufler une <em>marque sur la peau</em></h2>
+        <p class="lead">Des pigments déposés dans la peau pour rapprocher la couleur d'une cicatrice, d'une vergeture ou d'une tache de celle de la peau qui l'entoure. Le résultat varie d'une personne à l'autre.</p>
+      </div>
+      <div class="am reveal">
+        <div class="clips am-vid">
+          <video src="videos/post-camouflage-cicatrices-vergetures.mp4" poster="images/esthetique/video-camouflage-cicatrices-vergetures.jpg" muted loop playsinline preload="none" aria-label="Le camouflage des cicatrices et des vergetures expliqué en vidéo"></video>
+          <video src="videos/post-camouflage-vitiligo.mp4" poster="images/esthetique/video-camouflage-vitiligo.jpg" muted loop playsinline preload="none" aria-label="Le camouflage du vitiligo expliqué en vidéo"></video>
+        </div>
+        <div class="am-pics">
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/camouflage-vergetures-avant-apres.jpg" alt="Vergetures avant et après le camouflage" loading="lazy" width="1280" height="916"></figure>
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/camouflage-cicatrice-main-avant-apres.jpg" alt="Cicatrice avant et après le camouflage" loading="lazy" width="1280" height="960"></figure>
+          <figure><span class="tag">Avant / après</span><img src="images/esthetique/camouflage-cicatrice-ventre-avant-apres.jpg" alt="Cicatrice au ventre avant et après le camouflage" loading="lazy" width="1280" height="943"></figure>
+        </div>
+      </div>
+      <div class="panel reveal" style="margin-top:clamp(28px,4vw,48px)">
+        <div class="svc"><h3>Camouflage des cicatrices</h3><span class="price">sur devis</span><p>La pigmentation rapproche la cicatrice de la couleur de la peau pour la rendre plus discrète.</p></div>
+        <div class="svc"><h3>Camouflage des vergetures</h3><span class="price">sur devis</span><p>Des pigments déposés dans la peau pour rapprocher la couleur des vergetures de celle de la peau qui les entoure.</p></div>
+        <div class="svc"><h3>Camouflage du vitiligo</h3><span class="price">sur devis</span><p>Sur des taches stables, la pigmentation rapproche leur couleur de celle de la peau. Un diagnostic est fait avant toute séance.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="peau" class="services" style="padding-top:0" aria-labelledby="peau-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="num" aria-hidden="true">04</span>
+        <span class="label">Soins de la peau</span>
+        <h2 id="peau-title">Raffermir, lisser, <em>raviver</em></h2>
+        <p class="lead">Des soins techniques du visage, choisis après un examen de votre peau.</p>
+      </div>
+      <div class="panel reveal">
+        <div class="svc"><h3>Hydrafacial</h3><span class="price">dès 400 DH</span><p>Nettoyage en profondeur et hydratation intense.</p></div>
+        <div class="svc"><h3>Radiofréquence visage</h3><span class="price">sur demande</span><p>Pour raffermir la peau et redessiner l'ovale du visage.</p></div>
+        <div class="svc"><h3>Microneedling</h3><span class="price">sur demande</span><p>Stimule la peau pour atténuer cicatrices, pores et ridules.</p></div>
+        <div class="svc"><h3>Photothérapie LED</h3><span class="price">dès 400 DH</span><p>La lumière pour apaiser la peau et lui redonner de l'éclat.</p></div>
+        <div class="svc"><h3>Jet plasma</h3><span class="price">sur demande</span><p>Un soin ciblé pour retendre la peau du visage.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="promise-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="num" aria-hidden="true">05</span>
+        <span class="label">Nos engagements</span>
+        <h2 id="promise-title">Entre de <em>bonnes mains</em></h2>
+      </div>
+      <div class="promises reveal">
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Hygiène stricte</h3>
+          <p>Matériel stérile à usage unique.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+          <h3>Un diagnostic avant tout</h3>
+          <p>Le soin et la technique sont choisis avec vous, après un examen de la peau. Si un soin ne vous convient pas, nous vous le disons.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span>
+          <h3>La retouche prévue</h3>
+          <p>Une séance de retouche environ un mois après, une fois la peau cicatrisée, pour ajuster si besoin.</p>
+        </div>
+        <div>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <h3>Un suivi sur WhatsApp</h3>
+          <p>Nous prenons de vos nouvelles le lendemain, à une semaine et à un mois.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact on-dark" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="label">Nous trouver</span>
+      <h2 id="contact-title" style="margin-top:18px">Parlons de <em>votre projet</em></h2>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20Esth%C3%A9tique%20m%C3%A9dicale" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver sur WhatsApp</a>
+        <button type="button" class="btn btn-line" data-rdv>Demander un rendez-vous</button>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=33.5875482%2C-7.6196189" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <h3>Adresse</h3>
+          <p>39 rue Omar Slaoui, Plateaux Taoufiq, 2e étage à droite<br>En face de la Clinique des Princes, à côté de la banque SGMB<br>Mers Sultan, Casablanca</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p><a href="tel:+212611563582">06 11 56 35 82</a> (mobile et WhatsApp)<br><a href="tel:+212522274942">05 22 27 49 42</a><br><a href="https://www.instagram.com/regard.sublime/" target="_blank" rel="noopener">Instagram @regard.sublime</a><br><a href="https://www.facebook.com/regardsublime.ma" target="_blank" rel="noopener">Facebook</a></p>
+        </div>
+        <div>
+          <h3>Horaires</h3>
+          <table class="hours">
+            <tbody>
+              <tr><td>Lundi au samedi</td><td>10 h – 20 h</td></tr>
+              <tr><td>Dimanche</td><td>Fermé</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Carte : Regard Sublime, 39 rue Omar Slaoui, Casablanca" src="https://www.google.com/maps?q=33.5875482,-7.6196189&z=17&hl=fr&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <p class="map-links"><a href="https://www.google.com/maps/dir/?api=1&destination=33.5875482%2C-7.6196189" target="_blank" rel="noopener">Lancer l'itinéraire</a><a href="https://www.google.com/maps?cid=7096666060193392650" target="_blank" rel="noopener">Ouvrir la fiche Google Maps</a></p>
+    </div>
+    <footer>
+      <div class="wrap">
+        <img src="images/logo-rs-blanc.png" alt="Logo Regard Sublime" width="360" height="310" loading="lazy">
+        <span>© 2026 Regard Sublime · Centre de beauté et maquillage permanent à Casablanca</span>
+        <a href="mentions-legales.html">Mentions légales et confidentialité</a>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<div class="dock">
+  <button type="button" class="btn btn-line" data-rdv>Demander un RDV</button>
+  <a class="btn btn-wa" href="https://wa.me/212611563582?text=Bonjour%20Regard%20Sublime%20%F0%9F%91%8B%0ADemande%20de%20rendez-vous.%0APrestation%20souhait%C3%A9e%20%3A%20Esth%C3%A9tique%20m%C3%A9dicale" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Réserver</a>
+</div>
+
+<dialog class="rdv" id="rdv" aria-labelledby="rdv-title">
+  <form id="rdv-form" novalidate>
+    <button type="button" class="rdv-close" id="rdv-close" aria-label="Fermer">×</button>
+    <span class="label">Rendez-vous</span>
+    <h2 id="rdv-title">Demander un <em>rendez-vous</em></h2>
+    <p class="rdv-lead">30 secondes : Wafae vous répond sur WhatsApp avec ses disponibilités.</p>
+    <label for="rdv-nom">Nom et prénom
+      <input id="rdv-nom" name="nom" type="text" autocomplete="name" required maxlength="60">
+    </label>
+    <label for="rdv-tel">Téléphone
+      <input id="rdv-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="06 00 00 00 00">
+    </label>
+    <label for="rdv-presta">Prestation souhaitée
+      <select id="rdv-presta" name="prestation" required>
+        <option value="">Choisir une prestation</option>
+        <option selected>Esthétique médicale</option>
+        <option>Micropigmentation capillaire</option>
+        <option>Microblading (sourcils)</option>
+        <option>Microshading (sourcils)</option>
+        <option>Eye-liner permanent</option>
+        <option>Glaçage des lèvres</option>
+        <option>Le Trio : sourcils, eye-liner et lèvres</option>
+        <option>Maquillage de mariée</option>
+        <option>Détatouage laser</option>
+        <option>Soin du visage</option>
+        <option>Formation</option>
+        <option>Autre prestation</option>
+      </select>
+    </label>
+    <div class="rdv-row">
+      <label for="rdv-jour">Jour souhaité
+        <input id="rdv-jour" name="jour" type="date">
+      </label>
+      <label for="rdv-moment">Créneau souhaité
+        <select id="rdv-moment" name="moment" required>
+          <option value="">Choisir</option>
+          <option>Matin (10 h – 13 h)</option>
+          <option>Après-midi (13 h – 17 h)</option>
+          <option>Fin de journée (17 h – 20 h)</option>
+          <option>Peu importe</option>
+        </select>
+      </label>
+    </div>
+    <p class="rdv-error" id="rdv-error" role="alert" hidden></p>
+    <button type="submit" class="btn btn-wa"><svg><use href="#wa"/></svg>Envoyer ma demande sur WhatsApp</button>
+    <p class="rdv-note">WhatsApp s'ouvre avec votre demande déjà écrite : il vous reste à appuyer sur Envoyer. Ce site n'enregistre pas vos informations. <a href="mentions-legales.html">Confidentialité</a></p>
+  </form>
+</dialog>
+
+<script>
+// Numéro WhatsApp de l'institut
+const WA = "https://wa.me/212611563582?text=";
+function waLink(text) { return WA + encodeURIComponent(text); }
+
+// Message WhatsApp pré-rempli pour chaque prestation
+(function () {
+  const msg = name => "Bonjour Regard Sublime 👋\nDemande de rendez-vous.\nPrestation souhaitée : " + name;
+  document.querySelectorAll(".svc").forEach(svc => {
+    const name = svc.querySelector("h3").textContent.trim();
+    const a = document.createElement("a");
+    a.className = "svc-wa"; a.target = "_blank"; a.rel = "noopener";
+    a.href = waLink(msg(name));
+    a.textContent = "Réserver sur WhatsApp";
+    a.setAttribute("aria-label", "Réserver sur WhatsApp : " + name);
+    svc.appendChild(a);
+  });
+  document.querySelectorAll("a[data-wa]").forEach(a => {
+    a.href = waLink(msg(a.dataset.wa)); a.target = "_blank"; a.rel = "noopener";
+  });
+})();
+
+// Formulaire de demande de rendez-vous : il compose le message WhatsApp, sans rien enregistrer
+(function () {
+  const dlg = document.getElementById("rdv"), form = document.getElementById("rdv-form"), err = document.getElementById("rdv-error");
+  const jour = document.getElementById("rdv-jour");
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  jour.min = today.toISOString().slice(0, 10);
+  function open() { err.hidden = true; if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+  function close() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
+  document.querySelectorAll("[data-rdv]").forEach(b => b.addEventListener("click", open));
+  document.getElementById("rdv-close").addEventListener("click", close);
+  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const f = form.elements, nom = f.nom.value.trim(), tel = f.tel.value.trim(), digits = tel.replace(/\D/g, "");
+    let m = "";
+    if (!nom) m = "Indiquez votre nom et votre prénom.";
+    else if (digits.length < 9) m = "Indiquez un numéro de téléphone complet.";
+    else if (!f.prestation.value) m = "Choisissez la prestation souhaitée.";
+    else if (!f.moment.value) m = "Choisissez un créneau.";
+    else if (f.jour.value && new Date(f.jour.value + "T12:00").getDay() === 0) m = "L'institut est fermé le dimanche : choisissez un autre jour.";
+    if (m) { err.textContent = m; err.hidden = false; return; }
+    let quand = f.moment.value;
+    if (f.jour.value) {
+      const d = new Date(f.jour.value + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+      quand = d + ", " + quand.charAt(0).toLowerCase() + quand.slice(1);
+    }
+    const text = "Bonjour Regard Sublime 👋\nDemande de rendez-vous\n• Nom : " + nom + "\n• Téléphone : " + tel +
+                 "\n• Prestation souhaitée : " + f.prestation.value + "\n• Créneau souhaité : " + quand;
+    const url = waLink(text);
+    const w = window.open(url, "_blank", "noopener");
+    if (!w) location.href = url;
+    close();
+  });
+})();
+
+// Onglets des prestations (clic et flèches du clavier)
+(function () {
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  function select(tab) {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      select(next); next.focus();
+    });
+  });
+})();
+
+// Menu sur téléphone
+(function () {
+  const btn = document.getElementById('menu-btn'), nav = document.getElementById('nav');
+  function set(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  btn.addEventListener('click', () => set(!nav.classList.contains('open')));
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') set(false); });
+})();
+
+// Les vidéos de résultats ne jouent que lorsqu'elles sont à l'écran
+(function () {
+  const vids = document.querySelectorAll('.clips video');
+  if (!('IntersectionObserver' in window)) { vids.forEach(v => { v.controls = true; }); return; }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.play().catch(() => { en.target.controls = true; }); } else { en.target.pause(); } });
+  }, { threshold: 0.35 });
+  vids.forEach(v => io.observe(v));
+})();
+
+// Apparition douce des blocs au défilement
+(function () {
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(e => io.observe(e));
+})();
+</script>
+</body>
+</html>
