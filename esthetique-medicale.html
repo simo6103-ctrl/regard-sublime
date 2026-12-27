@@ -359,6 +359,8 @@ footer a { color: inherit; text-underline-offset: 4px; }
   .js .reveal { opacity: 1; transform: none; }
 }
 /* Page dédiée */
+.hero-media .main.visuel { border-radius: var(--r); object-position: 50% 50%; box-shadow: 0 30px 60px -30px rgba(27,18,21,.35); }
+@media (max-width: 900px) { .hero-media:has(.visuel) { width: 100%; max-width: 520px; } }
 .hero h1 { font-size: clamp(38px, 10.4vw, 96px); overflow-wrap: break-word; }
 .am { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: clamp(18px, 3vw, 40px); align-items: start; }
 .am-vid { grid-template-columns: 1fr; gap: 14px; }
@@ -411,8 +413,7 @@ footer a { color: inherit; text-underline-offset: 4px; }
         </div>
       </div>
       <div class="hero-media">
-        <img class="main" src="images/ambiance-salle-de-soin.jpg" alt="Une salle de soin" width="720" height="900">
-        <div class="float"><b>+ de 15 ans</b> d'expérience en pigmentation</div>
+        <img class="main visuel" src="images/esthetique/esthetique-medicale-4-activites.jpg" alt="Quatre avant / après : micropigmentation capillaire, détatouage, camouflage des cicatrices et vergetures, camouflage du vitiligo" width="1080" height="1350">
       </div>
     </div>
   </section>
@@ -430,6 +431,8 @@ footer a { color: inherit; text-underline-offset: 4px; }
           <video src="videos/post-micropigmentation-capillaire.mp4" poster="images/posts/video-micropigmentation-capillaire.jpg" muted loop playsinline preload="none" aria-label="La micropigmentation capillaire expliquée en vidéo"></video>
         </div>
         <div class="am-pics">
+          <figure><img src="images/posts/capillaire-ligne-frontale-avant-apres.jpg" alt="Ligne frontale avant et après la micropigmentation capillaire" loading="lazy" width="1080" height="1350"></figure>
+          <figure><img src="images/posts/capillaire-raie-avant-apres.jpg" alt="Raie clairsemée avant et après la micropigmentation capillaire" loading="lazy" width="1080" height="1350"></figure>
           <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-1-ligne-frontale.jpg" alt="Ligne frontale avant et après la micropigmentation capillaire" loading="lazy" width="1264" height="954"></figure>
           <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-2-densite.jpg" alt="Densité du cuir chevelu avant et après la micropigmentation capillaire" loading="lazy" width="1257" height="942"></figure>
           <figure><span class="tag">Avant / après</span><img src="images/esthetique/capillaire-3-sommet.jpg" alt="Sommet du crâne avant et après la micropigmentation capillaire" loading="lazy" width="848" height="1280"></figure>
