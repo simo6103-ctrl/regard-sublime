@@ -28,3 +28,11 @@
     window.open('https://wa.me/212611563582?text=' + encodeURIComponent(t), '_blank', 'noopener');
   });
 })();
+// Apparition douce des blocs au défilement
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  var blocs = document.querySelectorAll('main section > .cadre > *, .cartes li, .galerie a, .grille figure');
+  var obs = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vu'); obs.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  blocs.forEach(function (b, i) { b.classList.add('apparait'); obs.observe(b); });
+})();
